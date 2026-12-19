@@ -10,6 +10,11 @@
     "url": "https://hamed7ir.github.io/ecureuil-hamed7ir-apps/sources.json"
   },
   {
+    "id": "openrt_discord_fratta",
+    "name": "OpenRT Discord Fratta source (UNOFFICIAL)",
+    "url": "https://fraaaaa4.github.io/Ecureuil-fratta-apps/sources.json"
+  },
+  {
     "id": "openrt_fratta",
     "name": "OpenRT Fratta source (UNOFFICIAL)",
     "url": "https://fraaaaa4.github.io/Ecureuil-fratta-apps/sources.json"
